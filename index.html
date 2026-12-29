@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nova Client</title>
+<meta name="description" content="Nova Client is a free, unofficial launcher in development for players who own Minecraft: Java Edition.">
+<style>
+:root { color-scheme: dark; --bg: #0c1822; --text: #eef4f8; --dim: #b4c3ce; --accent: #c3f35b; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--bg); color: var(--text); font: 17px/1.6 "Segoe UI", system-ui, sans-serif; }
+main, footer { width: min(820px, 100% - 40px); margin: auto; }
+header { padding: 56px 0 28px; } h1 { font-size: clamp(38px, 7vw, 60px); line-height: 1.1; }
+header p { margin-top: 12px; font-size: 20px; color: var(--dim); }
+img { display: block; width: 100%; height: auto; }
+h2 { margin: 44px 0 10px; font-size: 25px; color: var(--accent); } p + p { margin-top: 12px; } ul { padding-left: 22px; } li { margin: 6px 0; }
+.legal { padding: 16px 18px; background: #3a2c10; color: #ffe0a3; font-weight: 600; }
+footer { margin-top: 48px; padding: 24px 0 48px; color: var(--dim); font-size: 15px; } a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Nova Client</h1>
+    <p>A free, unofficial Windows launcher for players who own Minecraft: Java Edition. Currently in development.</p>
+  </header>
+  <p class="legal">NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</p>
+  <h2>What it does</h2>
+  <ul>
+    <li>Installs and starts release versions from 1.8 onward, using files downloaded from Mojang's own servers.</li>
+    <li>Selects the Java version each release needs.</li>
+    <li>Can install Fabric and open performance mods, such as Sodium and Lithium, from Modrinth.</li>
+    <li>Previews original cosmetics in the launcher. They do not appear in the game yet.</li>
+  </ul>
+  <p><img src="nova.png" width="1180" height="720" alt="Nova Client home screen with a player character on a small island and a Play button"></p>
+  <h2>Sign-in and ownership</h2>
+  <p>You must sign in with a Microsoft account that owns Minecraft: Java Edition before you can play. There is no offline or demo mode, and Nova does not bypass authentication or ownership checks.</p>
+  <p>Sign-in happens on Microsoft's website in your own browser. Nova never sees your password.</p>
+  <h2 id="privacy">Privacy</h2>
+  <ul>
+    <li>Nova has no server and no analytics, and it does not send your data to its developer.</li>
+    <li>Your Minecraft name, profile ID and session tokens are stored only on your PC, encrypted for your Windows user.</li>
+    <li>Tokens are sent only to Microsoft, Xbox and Minecraft services, to sign you in and start the game.</li>
+    <li>Signing out deletes the saved account from your PC. You can also remove access from your Microsoft account settings.</li>
+    <li>Nova contacts Mojang, Fabric and Modrinth to download game files, the mod loader and mods.</li>
+  </ul>
+  <h2>Price</h2>
+  <p>Nova Client is free and sells nothing.</p>
+</main>
+<footer>Minecraft is a trademark of Microsoft. Fabric, Sodium, Lithium and Modrinth belong to their respective owners.</footer>
+</body>
+</html>
